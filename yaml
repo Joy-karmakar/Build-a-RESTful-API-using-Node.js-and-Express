@@ -1,0 +1,38 @@
+
+
+## 🛠 API Endpoints
+
+| Method | Endpoint       | Description                     |
+|--------|----------------|---------------------------------|
+| GET    | /users         | Get list of all users           |
+| GET    | /users/:id     | Get user by ID                  |
+| POST   | /user          | Add a new user                  |
+| PUT    | /user/:id      | Update an existing user         |
+| DELETE | /user/:id      | Delete a user                   |
+
+
+## ⚙ Middleware Included
+
+### 1️⃣ Logging Middleware  
+Logs method, URL, and response status code.
+
+### 2️⃣ Validation Middleware  
+Ensures required fields exist:
+- id  
+- firstName  
+- lastName  
+- hobby  
+
+If any field is missing, it returns `400 Bad Request`.
+
+## Testing
+we can test the API using ThunderClient.  
+Include screenshots of:
+- All 5 routes  
+- Success and error cases  
+
+##  In-Memory Data Source
+Users are stored inside `users.js` as an array for simplicity.
+
+##  Author
+Developed by Khushbu Kumari for REST API assignment.
