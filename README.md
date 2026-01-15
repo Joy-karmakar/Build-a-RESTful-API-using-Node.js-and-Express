@@ -1,10 +1,10 @@
-# REST API Assignment – Users Management
+$$ REST API Assignment – Users Management
 
 This project is a simple RESTful API built with Node.js and Express.  
 It demonstrates concepts such as routing, middleware usage, HTTP methods,
 error handling, and working with an in-memory data source.
 
-## Features
+$$ Features
 - Fetch all users
 - Fetch a user by ID
 - Add a new user
@@ -13,7 +13,7 @@ error handling, and working with an in-memory data source.
 - Custom logging middleware
 - Validation middleware for POST and PUT requests
 
-##  Project Structure
+$$  Project Structure
 
 rest-api-assignment/
 │── server.js  
@@ -24,8 +24,10 @@ rest-api-assignment/
 │── package.json  
 
 
+GitHub Repository Link :-***** https://github.com/Joy-karmakar/Build-a-RESTful-API-using-Node.js-and-Express *****
+Author :- Joyanta Karmakar *****
 
-##  Installation & Setup
+[ Installation & Setup ]
 
 1. Install dependencies 
    npm install
@@ -37,4 +39,4 @@ rest-api-assignment/
   http://localhost:5000
 
 4. Screenshot of output : 
-D:\rest-api-assignment\Output Image
+** https://github.com/Joy-karmakar/Build-a-RESTful-API-using-Node.js-and-Express/tree/main/Output%20Image **
